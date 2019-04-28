@@ -1,0 +1,5 @@
+### Disclaimer
+Solidum Network reserves the right to cancel any award(s) provided if the submission infringes or constitutes a misappropriation of any right of any third party.
+Your participation in this program and your work submission means that you grant Solidum Network a worldwide, royalty-free, non-exclusive right and license to use the work, your name, for purposes in connection with promoting the Solidum Community Bounty Program and Solidum Network to a reasonable extent. Solidum Network will be the aforementioned information in a manner that will not harm or disparage your reputation.
+Solidum Network reserves the right to update the terms, rewards and rules in connection with the Solidum Community Bounty Program at any time without giving prior notice to you.
+All rewards will be paid in Solidum coin (SUM). The exchange rate between SUM and United States Dollar will be determined by Solidum Network Core Team according to the prevailing market conditions.
