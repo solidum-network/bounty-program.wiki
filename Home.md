@@ -1,1 +1,1 @@
-Welcome to the bounty-program wiki!
+Welcome to the Solidum Community Bounty Program Wiki!
