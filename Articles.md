@@ -14,4 +14,4 @@ Solidum Network Core Team will review your article(s) submitted within 10 workin
 
 ## Apply
 
-[Apply now](https://forms.gle/dA2vQxzUayYFhziP8).
+[Apply now](https://forms.gle/dA2vQxzUayYFhziP8)
