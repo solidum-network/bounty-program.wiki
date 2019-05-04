@@ -2,7 +2,7 @@ Welcome to the Solidum Community Bounty Program Wiki!
 
 * **Articles**
 
-> Earn up to USD 5 equivalent of SUM for each qualified article submitted.
+> Earn up to USD $25 equivalent of SUM for each qualified article submitted.
 
 * **Technical Documentation**
 
